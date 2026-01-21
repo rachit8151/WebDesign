@@ -1,0 +1,364 @@
+/* ==================================================
+   GLOBAL RESET
+   ================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+/* ==================================================
+   HEADER
+   ================================================== */
+.dashboard-header {
+    height: 70px;
+    background: #0b5ed7;
+    color: #ffffff;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-right button {
+    background: #dc3545;
+    border: none;
+    padding: 6px 14px;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* ==================================================
+   MAIN LAYOUT
+   ================================================== */
+.content-wrapper {
+    display: flex;
+    height: calc(100vh - 70px);
+}
+
+/* ==================================================
+   SIDEBAR
+   ================================================== */
+.sidebar {
+    width: 220px;
+    background: #1e293b;
+    color: white;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 20px 0;
+}
+
+.sidebar li {
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    background: #334155;
+}
+
+/* ==================================================
+   MAIN CONTENT
+   ================================================== */
+.main-content {
+    flex: 1;
+    padding: 30px;
+    background: #f1f5f9;
+    overflow-y: auto;
+}
+
+/* ==================================================
+   LIBRARY – CONTROLS
+   ================================================== */
+.rule-text {
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #374151;
+}
+
+.library-controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.library-controls input,
+.library-controls select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+}
+
+/* ==================================================
+   LIBRARY – TABLE
+   ================================================== */
+.library-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+.library-table th,
+.library-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.library-table th {
+    background: #e0e7ff;
+    font-weight: 600;
+}
+
+.library-table tr:hover {
+    background: #f8fafc;
+}
+
+/* ==================================================
+   STATUS TEXT
+   ================================================== */
+.available {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.issued {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+/* ==================================================
+   BUTTONS
+   ================================================== */
+.issue-btn {
+    background: #2563eb;
+    color: white;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.return-btn {
+    background: #16a34a;
+    color: white;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.disabled-btn {
+    background: #9ca3af;
+    color: white;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: not-allowed;
+}
+
+/* ==================================================
+   RESPONSIVE
+   ================================================== */
+@media (max-width: 768px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
+
+.library-table td:nth-child(4) {
+    font-size: 13px;
+    color: #374151;
+}
+
+/* ===============================
+   BOOKING TABLE
+   =============================== */
+
+.booking-table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.booking-table th,
+.booking-table td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: center;
+}
+
+.booking-table th {
+    background: #e0e7ff;
+    font-weight: 600;
+}
+
+/* Messages */
+.success-msg {
+    margin-top: 15px;
+    padding: 10px;
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 6px;
+}
+
+.error-msg {
+    margin-top: 15px;
+    padding: 10px;
+    background: #fee2e2;
+    color: #991b1b;
+    border-radius: 6px;
+}
+
+/* ===============================
+   FACILITY BOOKING
+   =============================== */
+
+.booking-form {
+    max-width: 420px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.booking-form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 500;
+}
+
+.booking-form select,
+.booking-form input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.booking-form button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: #0b5ed7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Messages */
+.success-msg {
+    margin-top: 15px;
+    padding: 10px;
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 6px;
+}
+
+.error-msg {
+    margin-top: 15px;
+    padding: 10px;
+    background: #fee2e2;
+    color: #991b1b;
+    border-radius: 6px;
+}
+
+/* Booking Table */
+.booking-table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.booking-table th,
+.booking-table td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: center;
+}
+
+.booking-table th {
+    background: #e0e7ff;
+}
+
+/* ===============================
+   NOTICE BOARD
+   =============================== */
+
+.notice-controls {
+    margin-bottom: 15px;
+}
+
+.notice-controls select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.notice-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.notice-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #2563eb;
+}
+
+.notice-card.exam {
+    border-left-color: #dc2626;
+}
+
+.notice-card.event {
+    border-left-color: #16a34a;
+}
+
+.notice-card.holiday {
+    border-left-color: #f59e0b;
+}
+
+.notice-card.circular {
+    border-left-color: #7c3aed;
+}
+
+.notice-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.notice-header h4 {
+    font-size: 16px;
+}
+
+.notice-header span {
+    font-size: 12px;
+    color: gray;
+}
+
+.no-notice {
+    color: gray;
+    font-style: italic;
+}
+
